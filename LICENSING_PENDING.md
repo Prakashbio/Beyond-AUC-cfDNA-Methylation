@@ -1,3 +1,3 @@
-# Rights approval required
+# Licensing and outstanding rights checks
 
-Proposed: MIT for original software; CC BY 4.0 for author-created documentation, figures, derived evidence map and templates. No licence is granted by this candidate. Obtain written approval from both authors and check ownership/third-party rights, then add the full applicable licence text and per-file notices before publishing. Do not relicense third-party material.
+Both authors have approved CC BY 4.0 for their original scientific resources. See [LICENSE-SCIENTIFIC-RESOURCES.md](LICENSE-SCIENTIFIC-RESOURCES.md) for attribution, scope and exclusions. Original software uses the existing MIT [LICENSE](LICENSE). Confirm applicable institutional rights and copyright attribution before the formal tagged release. Third-party material retains its existing rights. The repository and companion website are public; a formal tagged release is pending.
