@@ -1,10 +1,14 @@
-# GitHub-only deployment checklist (rc.17)
+# Public toolkit release checklist (rc.18)
 
-The private repository `Prakashbio/Beyond-AUC-cfDNA-Methylation` has been created and write access confirmed. GitHub Pages deployment remains pending.
+The repository is public and the companion website is deployed at https://prakashbio.github.io/Beyond-AUC-cfDNA-Methylation/. The toolkit remains a release candidate.
 
-1. Obtain both authors’ written approval of matrix/claims, content, rights, licences and public release. The current evidence codes are author-verified as reported; rebuild and document any subsequent changes. Do not publish the internal verification archive.
-2. Use the existing private repository during author review; make it public only with approval. Upload the contents of the standalone website ZIP to the repository root (include `.nojekyll`). Add approved licence texts and notices, complete CITATION.cff with verified repository URL, and retain README, version and CHANGELOG.
-3. After approval, remove the draft/noindex restriction and replace provisional wording only where supported. Set the release version to `v1.0.0`; tag the exact commit and create a GitHub Release. Record the release URL, full commit SHA, date and SHA-256 manifest of the released files. Avoid modifying existing tags; use a new version for changes.
-4. Settings > Pages > Build and deployment: Deploy from a branch; main; /(root). Wait for the deployment success notification; use the actual URL displayed in Settings. Check HTTP response and site identity. Test the calculator, CSV export, mobile navigation, keyboard controls, filters, all download links and DOI source links on the deployed site. Record browser/device/version and results. No patient data should be entered.
-5. Replace the manuscript's planned-release statement with the verified repository/release and Pages URLs. Provide a complete static supplement with the submitted article so the scientific evidence does not depend on website uptime. Once published, crosslink the article DOI on the site and add it to CITATION.cff (preferred-citation) with verified article metadata. No additional repository DOI or archival service is required by the chosen plan; confirm journal acceptance.
-6. Keep the frozen article-associated release intact, publish later corrections as tagged releases and update the website transparently. Maintain a private institutional backup for long-term preservation.
+- [x] Repository and static website deployed; `.nojekyll` present.
+- [x] Both authors report manual verification of the evidence classifications; no independent blinded duplicate coding was performed.
+- [x] Both authors approve CC BY 4.0 for original scientific resources; MIT notice retained for software.
+- [x] Four-layer framework, six-phase roadmap, evidence explorer, passport and calculator enhancements committed.
+- [ ] Complete applicable institutional and third-party rights checks and formal release approval.
+- [ ] Test live desktop and mobile layouts, keyboard navigation, calculator boundary conditions, filters, source detail, CSV import/export, print and all downloads/DOI links. Record results; no patient information should be entered.
+- [ ] Verify SHA-256 manifest against a clean checkout.
+- [ ] Freeze and tag the exact approved commit as v1.0.0, create the release and record the full commit SHA, release URL and date.
+- [ ] Include the verified repository, Pages and frozen release URLs in the manuscript. Provide static supplementary materials independently of site availability.
+- [ ] After article publication, update citation metadata with verified article DOI. Preserve historical releases; issue new versions for corrections. Keep a private institutional backup.
