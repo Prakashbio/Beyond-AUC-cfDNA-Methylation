@@ -27,7 +27,7 @@ def project(n, prevalence, sensitivity, specificity):
 if __name__ == "__main__":
     p = ArgumentParser(description=__doc__)
     p.add_argument("--n", type=int, default=100000)
-    p.add_argument("--prevalence", type=float, default=0.005, help="proportion, e.g. 0.005 for 0.5%")
+    p.add_argument("--prevalence", type=float, default=0.005, help="proportion, e.g. 0.005 for 0.5%%")
     p.add_argument("--sensitivity", type=float, default=0.5, help="proportion")
     p.add_argument("--specificity", type=float, default=0.99, help="proportion")
     a = p.parse_args()
