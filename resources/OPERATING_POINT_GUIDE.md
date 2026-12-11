@@ -6,9 +6,9 @@ For N people, cancer prevalence p, sensitivity Se and specificity Sp, expected T
 
 The assumptions of stable sensitivity and specificity across populations are illustrative only. Case mix, stage, measurement and follow-up can alter both. This calculator does not estimate confidence intervals, competing risks, repeated-round performance, overdiagnosis or clinical utility; those require appropriate data and designs. The example passport explicitly records untested fields rather than imputing evidence.
 
-- Open `operating_point_calculator.html` locally in a browser (no network or external libraries).
+- Open `../calculator.html` locally in a browser (no network or external libraries).
 - Run `python operating_point_calculator.py --n 100000 --prevalence 0.005 --sensitivity 0.5 --specificity 0.99` (use proportions, not percentages).
 - `illustrative_operating_points.csv` contains 16 synthetic scenarios varying prevalence and specificity while holding sensitivity fixed at 50%.
 - `worked_validation_passport_example.csv` demonstrates the 19 reporting fields. It is not a completed study assessment or another publication in the matrix.
 
-After publication, cite the associated article and the specific GitHub release tag and commit used. The authors must approve release and licence before public distribution.
+After publication, cite the associated article and the specific GitHub release tag and commit used. The repository and companion site are publicly accessible; cite the exact commit until a formal release is available. See the repository licence notices for scope and exclusions.
