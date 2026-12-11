@@ -89,7 +89,9 @@ def verify_links(pages):
 
 def verify_science(data):
     matrix = csv_rows("evidence_matrix.csv")
-    domains = csv_rows("domain_codebook.csv")
+    codebook = csv_rows("domain_codebook.csv")
+    require(len(codebook) == 14 and codebook[-1]["Domain"] == "Scope", "Expected 13 domains plus the Scope note")
+    domains = codebook[:-1]
     decisions = csv_rows("source_decisions.csv")
     passport = csv_rows("validation_passport.csv")
     publications = csv_rows("core_publications.csv")
