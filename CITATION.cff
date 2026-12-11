@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Author-review candidate; after publication cite the associated review and the specific GitHub release used."
+message: "Public release candidate; cite the toolkit version and exact commit. Cite the associated review when published."
 title: "Beyond AUC: cfDNA Methylation Classifier Validation Toolkit"
 type: software
 authors:
@@ -9,5 +9,6 @@ authors:
   - family-names: Modhukur
     given-names: Vijayachitra
     affiliation: University of Tartu
-version: 1.0.0-rc.17
+version: 1.0.0-rc.19
 repository-code: "https://github.com/Prakashbio/Beyond-AUC-cfDNA-Methylation"
+url: "https://prakashbio.github.io/Beyond-AUC-cfDNA-Methylation/"
